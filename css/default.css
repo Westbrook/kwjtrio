@@ -338,3 +338,7 @@ padding: 0 0 3px;
 .right-nav li a:hover {
 color: #A2864E;
 }
+
+* {
+	scroll-behavior: smooth;
+}
